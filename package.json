@@ -1,0 +1,17 @@
+{
+  "name": "filesure-cin-llpin-checker",
+  "version": "1.0.0",
+  "description": "FileSure CIN & LLPIN structural format validation utility",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/validator.test.mjs"
+  },
+  "keywords": [
+    "cin",
+    "llpin",
+    "mca",
+    "compliance",
+    "filesure"
+  ],
+  "license": "MIT"
+}
